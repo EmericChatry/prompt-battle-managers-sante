@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "id": "directeurs",
   "title": "Directeurs en médico-social",
-  "description": "Deux défis de direction en établissement médico-social : cadrer l'usage de Copilot devant le CSE, puis lancer le pilotage de l'évaluation HAS.",
+  "description": "Deux défis de direction en établissement médico-social : cadrer l'usage de Microsoft 365 Copilot devant le CSE, puis lancer le pilotage de l'évaluation HAS.",
   "scenarios": [
     {
       "id": "directeurs-1",
       "title": "La note au CSE",
-      "situation": "Vous dirigez un foyer d'accueil médicalisé de 45 résidents et 60 salariés, au sein d'une association de 14 établissements. Plusieurs salariés rédigent déjà des écrits professionnels avec une IA gratuite sur leur téléphone personnel. La direction générale a décidé de généraliser Copilot Chat avec le compte professionnel. Le CSE se réunit dans dix jours. Deux élus ont demandé ce qui allait changer et si les données des résidents étaient protégées.",
-      "mission": "Obtenez de votre IA la note d'information remise au CSE : à quoi servira Copilot, ce qui est autorisé et interdit pour les données, comment les salariés seront formés et accompagnés.",
+      "situation": "Vous dirigez un foyer d'accueil médicalisé de 45 résidents et 60 salariés, au sein d'une association de plusieurs établissements. Plusieurs salariés rédigent déjà des écrits professionnels avec une IA gratuite sur leur téléphone personnel. La direction générale a décidé de généraliser Microsoft 365 Copilot avec le compte professionnel. Le CSE se réunit dans dix jours. Deux élus ont demandé ce qui allait changer et si les données des résidents étaient protégées.",
+      "mission": "Obtenez de votre IA la note d'information remise au CSE : à quoi servira Microsoft 365 Copilot, ce qui est autorisé et interdit pour les données, comment les salariés seront formés et accompagnés.",
       "durationSeconds": 900,
       "method": [
         "Rôle",
