@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "directeurs",
-  "title": "Directeurs en médico-social",
-  "description": "Deux défis de direction en établissement médico-social : cadrer l'usage de Microsoft 365 Copilot devant le CSE, puis lancer le pilotage de l'évaluation HAS.",
+  "title": "Directeurs et responsables",
+  "description": "Deux défis de direction : cadrer l'usage de Microsoft 365 Copilot devant le CSE, puis lancer le pilotage de l'évaluation HAS.",
   "scenarios": [
     {
       "id": "directeurs-1",

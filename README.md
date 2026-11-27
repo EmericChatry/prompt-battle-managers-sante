@@ -21,7 +21,7 @@ Paquets actuels :
 
 - `managers` : Managers en santé (« Le mail impossible », « La réunion d'équipe »).
 - `formateur` : Formateurs en santé (« Le cours à sauver », « Le test à construire »).
-- `directeurs` : Directeurs en médico-social (« La note au CSE », « Le COPIL de l'évaluation »).
+- `directeurs` : Directeurs et responsables (« La note au CSE », « Le COPIL de l'évaluation »).
 
 Champs d'un scénario : `id`, `title`, `situation`, `mission`, `durationSeconds` (900 pour 15 minutes), `method` (Rôle, Contexte, Tâche, Format dans cet ordre), `grading` (échelle sur 20 et 4 critères). Facultatifs : `material` (encadré affiché aux équipes, avec `title` et `text`), `fictitiousCopies` et `referenceGrade` (réservés à une future manche de notation, non utilisés).
 
